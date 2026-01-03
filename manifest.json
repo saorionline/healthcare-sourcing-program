@@ -3,8 +3,16 @@
   "name": "Healthcare Program Extension",
   "version": "1.0",
   "description": "A tailored program for the US healthcare system.",
+<<<<<<< HEAD
   "action": {
     "default_popup": "popup/index.html"
+=======
+  "permissions": [
+    "storage"
+  ],
+  "action": {
+    "default_popup": "index.html"
+>>>>>>> d59372961a90a749f6a9b89fd919c7765f6f2e67
   },
   "icons": {
         "16": "images/icon-16.png",
@@ -12,6 +20,7 @@
         "48": "images/icon-48.png",
         "128": "images/icon-128.png"
     },
+<<<<<<< HEAD
   "permissions": ["tabs"],
   "host_permissions": [
     "https://www.linkedin.com/*",
@@ -28,5 +37,9 @@
   ],
   "background": {
     "service_worker": "background.js"
+=======
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+>>>>>>> d59372961a90a749f6a9b89fd919c7765f6f2e67
   }
 }
